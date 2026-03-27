@@ -3,8 +3,15 @@
 CanHandler::CanHandler() : _running(false), _callback(nullptr) {}
 
 bool CanHandler::begin() {
-    // General config: listen-only mode avoids disturbing the bus
-    // Set to TWAI_MODE_NORMAL if you ever need to send frames
+    // Broche S du TJA1051 : HIGH = Silent mode matériel (aucune émission physique)
+    // Double sécurité avec TWAI_MODE_LISTEN_ONLY côté logiciel
+#if CAN_SILENT_PIN >= 0
+    pinMode(CAN_SILENT_PIN, OUTPUT);
+    digitalWrite(CAN_SILENT_PIN, HIGH);  // TJA1051 Silent ON
+    Serial.println("[CAN] TJA1051 Silent mode activé (broche S = HIGH)");
+#endif
+
+    // TWAI_MODE_LISTEN_ONLY : le contrôleur ESP32 n'émet pas d'ACK non plus
     twai_general_config_t g_config = TWAI_GENERAL_CONFIG_DEFAULT(
         CAN_TX_PIN, CAN_RX_PIN, TWAI_MODE_LISTEN_ONLY
     );
@@ -25,7 +32,7 @@ bool CanHandler::begin() {
     }
 
     _running = true;
-    Serial.println("[CAN] Bus started at 125 kbps (listen-only)");
+    Serial.println("[CAN] Bus démarré à 125 kbps — double listen-only (logiciel + TJA1051 S)");
     return true;
 }
 

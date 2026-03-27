@@ -3,12 +3,18 @@
 // ============================================================
 // Peugeot 307 CC CAN Bus Dashboard - Configuration
 // Hardware: LilyGO TTGO T-Display (ESP32)
+// Transceiver: NXP TJA1051 (module violet) — logique 3.3V compatible
 // ============================================================
 
 // --- CAN Bus (TWAI) GPIO pins ---
-// Connect to SN65HVD230 or MCP2551 transceiver
+// Connecté au TJA1051 : CTX → GPIO26, CRX → GPIO27
 #define CAN_TX_PIN      GPIO_NUM_26
 #define CAN_RX_PIN      GPIO_NUM_27
+
+// Broche S du TJA1051 : HIGH = Silent mode (listen-only matériel)
+// Relier à GPIO25 ou directement au +3.3V de la carte.
+// Si câblé sur +3.3V fixe, mettre CAN_SILENT_PIN à -1.
+#define CAN_SILENT_PIN  GPIO_NUM_25   // -1 si câblé directement sur 3.3V
 
 // CAN Bus speed: Peugeot 307 Comfort/Body CAN = 125 kbps
 #define CAN_SPEED       TWAI_TIMING_CONFIG_125KBITS()

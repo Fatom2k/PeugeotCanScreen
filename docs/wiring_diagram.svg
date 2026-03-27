@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" width="960" height="680" font-family="'Courier New', monospace">
+
+  <!-- Background -->
+  <rect width="960" height="680" fill="#111827"/>
+
+  <!-- Title -->
+  <text x="480" y="34" text-anchor="middle" font-size="17" font-weight="bold" fill="#e5e7eb">Peugeot 307 CC — Câblage CAN Bus Dashboard</text>
+  <text x="480" y="54" text-anchor="middle" font-size="11" fill="#6b7280">LilyGO TTGO T-Display (ESP32)  +  NXP TJA1051 (module violet)  +  Bus confort 125 kbps</text>
+  <line x1="30" y1="64" x2="930" y2="64" stroke="#374151" stroke-width="1"/>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- OBD2 / BSI ACCESS                                  -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <rect x="30" y="80" width="170" height="310" rx="8" fill="#1f2937" stroke="#4b5563" stroke-width="1.5"/>
+  <rect x="30" y="80" width="170" height="28" rx="8" fill="#374151"/>
+  <rect x="30" y="100" width="170" height="8" fill="#374151"/>
+  <text x="115" y="99" text-anchor="middle" font-size="12" font-weight="bold" fill="#9ca3af">OBD2  /  BSI</text>
+
+  <!-- Pins -->
+  <!-- 12V -->
+  <circle cx="50" cy="130" r="5" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+  <text x="62" y="134" font-size="11" fill="#fbbf24">Pin 16 — +12V batterie</text>
+
+  <!-- GND -->
+  <circle cx="50" cy="158" r="5" fill="#6b7280" stroke="#9ca3af" stroke-width="1"/>
+  <text x="62" y="162" font-size="11" fill="#9ca3af">Pin 4/5 — Masse</text>
+
+  <!-- separator -->
+  <line x1="42" y1="180" x2="190" y2="180" stroke="#374151" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="115" y="195" text-anchor="middle" font-size="10" fill="#4b5563">Bus confort 125 kbps</text>
+
+  <!-- CAN-H comfort -->
+  <circle cx="50" cy="215" r="5" fill="#7c3aed" stroke="#8b5cf6" stroke-width="1"/>
+  <text x="62" y="219" font-size="11" fill="#a78bfa">CAN-H  (125 kbps)</text>
+  <text x="62" y="232" font-size="9" fill="#6b7280">OBD2 pin 6 ou BSI</text>
+
+  <!-- CAN-L comfort -->
+  <circle cx="50" cy="255" r="5" fill="#0d9488" stroke="#14b8a6" stroke-width="1"/>
+  <text x="62" y="259" font-size="11" fill="#5eead4">CAN-L  (125 kbps)</text>
+  <text x="62" y="272" font-size="9" fill="#6b7280">OBD2 pin 14 ou BSI</text>
+
+  <!-- separator -->
+  <line x1="42" y1="285" x2="190" y2="285" stroke="#374151" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="115" y="300" text-anchor="middle" font-size="10" fill="#4b5563">Alimentation</text>
+
+  <!-- 5V out from regulator note -->
+  <circle cx="50" cy="320" r="5" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+  <text x="62" y="324" font-size="11" fill="#fbbf24">+12V → régulateur</text>
+  <text x="62" y="337" font-size="9" fill="#6b7280">→ 5V pour transceiver</text>
+
+  <circle cx="50" cy="360" r="5" fill="#6b7280" stroke="#9ca3af" stroke-width="1"/>
+  <text x="62" y="364" font-size="11" fill="#9ca3af">Masse commune</text>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- TJA1051 MODULE (violet)                            -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- PCB body -->
+  <rect x="340" y="80" width="155" height="370" rx="8" fill="#2d1b4e" stroke="#7c3aed" stroke-width="2"/>
+  <rect x="340" y="80" width="155" height="28" rx="8" fill="#3b1f63"/>
+  <rect x="340" y="100" width="155" height="8" fill="#3b1f63"/>
+  <text x="418" y="98" text-anchor="middle" font-size="12" font-weight="bold" fill="#c4b5fd">TJA1051</text>
+  <text x="418" y="113" text-anchor="middle" font-size="9" fill="#7c3aed">Module violet  —  NXP</text>
+
+  <!-- Chip representation -->
+  <rect x="375" y="270" width="80" height="60" rx="3" fill="#1a0a2e" stroke="#4c1d95" stroke-width="1"/>
+  <text x="415" y="296" text-anchor="middle" font-size="8" fill="#6d28d9">NXP</text>
+  <text x="415" y="308" text-anchor="middle" font-size="8" fill="#6d28d9">TJA1051</text>
+  <text x="415" y="320" text-anchor="middle" font-size="7" fill="#4c1d95">ISO 11898</text>
+
+  <!-- Capacitor symbol -->
+  <text x="418" y="358" text-anchor="middle" font-size="9" fill="#4c1d95">100nF bypass</text>
+
+  <!-- Left side pins (bus side) -->
+  <!-- CANH -->
+  <circle cx="350" cy="205" r="5" fill="#7c3aed" stroke="#8b5cf6" stroke-width="1.5"/>
+  <line x1="340" y1="205" x2="320" y2="205" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="357" y="209" font-size="11" fill="#a78bfa">CANH</text>
+
+  <!-- CANL -->
+  <circle cx="350" cy="235" r="5" fill="#0d9488" stroke="#14b8a6" stroke-width="1.5"/>
+  <line x1="340" y1="235" x2="320" y2="235" stroke="#14b8a6" stroke-width="2"/>
+  <text x="357" y="239" font-size="11" fill="#5eead4">CANL</text>
+
+  <!-- Right side pins (MCU side) -->
+  <!-- VCC -->
+  <circle cx="485" cy="133" r="5" fill="#fbbf24" stroke="#f59e0b" stroke-width="1.5"/>
+  <line x1="495" y1="133" x2="515" y2="133" stroke="#f59e0b" stroke-width="2"/>
+  <text x="450" y="137" font-size="11" fill="#fbbf24">VCC</text>
+  <text x="357" y="150" font-size="9" fill="#6b7280">+5V (alim. module)</text>
+
+  <!-- GND -->
+  <circle cx="485" cy="163" r="5" fill="#6b7280" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="495" y1="163" x2="515" y2="163" stroke="#9ca3af" stroke-width="2"/>
+  <text x="450" y="167" font-size="11" fill="#9ca3af">GND</text>
+
+  <!-- CTX -->
+  <circle cx="485" cy="193" r="5" fill="#f97316" stroke="#fb923c" stroke-width="1.5"/>
+  <line x1="495" y1="193" x2="515" y2="193" stroke="#fb923c" stroke-width="2"/>
+  <text x="450" y="197" font-size="11" fill="#fb923c">CTX</text>
+  <text x="357" y="210" font-size="8" fill="#6b7280">← TX depuis ESP32</text>
+
+  <!-- CRX -->
+  <circle cx="485" cy="223" r="5" fill="#22c55e" stroke="#4ade80" stroke-width="1.5"/>
+  <line x1="495" y1="223" x2="515" y2="223" stroke="#4ade80" stroke-width="2"/>
+  <text x="450" y="227" font-size="11" fill="#4ade80">CRX</text>
+  <text x="357" y="240" font-size="8" fill="#6b7280">→ RX vers ESP32</text>
+
+  <!-- S (Silent) -->
+  <circle cx="485" cy="253" r="5" fill="#0ea5e9" stroke="#38bdf8" stroke-width="1.5"/>
+  <line x1="495" y1="253" x2="515" y2="253" stroke="#38bdf8" stroke-width="2"/>
+  <text x="456" y="257" font-size="11" fill="#38bdf8">S</text>
+  <text x="357" y="268" font-size="8" fill="#38bdf8">← 3.3V = listen-only !</text>
+
+  <!-- NC -->
+  <circle cx="485" cy="283" r="5" fill="#374151" stroke="#6b7280" stroke-width="1"/>
+  <line x1="495" y1="283" x2="515" y2="283" stroke="#4b5563" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="450" y="287" font-size="11" fill="#4b5563">NC</text>
+  <text x="357" y="300" font-size="8" fill="#374151">non connecté</text>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- LilyGO T-Display (ESP32)                           -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <rect x="660" y="70" width="270" height="490" rx="10" fill="#1e3a3a" stroke="#0d9488" stroke-width="2"/>
+  <!-- PCB top band -->
+  <rect x="660" y="70" width="270" height="30" rx="10" fill="#134040"/>
+  <rect x="660" y="90" width="270" height="10" fill="#134040"/>
+  <text x="795" y="91" text-anchor="middle" font-size="13" font-weight="bold" fill="#5eead4">LilyGO TTGO T-Display</text>
+  <text x="795" y="110" text-anchor="middle" font-size="10" fill="#0d9488">ESP32  +  ST7789 1.14"  240×135</text>
+
+  <!-- Screen -->
+  <rect x="690" y="118" width="210" height="115" rx="5" fill="#050e18" stroke="#1e40af" stroke-width="2"/>
+  <rect x="695" y="123" width="200" height="105" rx="3" fill="#0a1628"/>
+  <!-- Screen content -->
+  <text x="795" y="148" text-anchor="middle" font-size="11" fill="#60a5fa">08:42:15      27/03/2026</text>
+  <line x1="695" y1="155" x2="895" y2="155" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="795" y="170" text-anchor="middle" font-size="10" fill="#6b7280">Inst:</text>
+  <text x="835" y="170" font-size="10" fill="#22d3ee">7.2 L/100</text>
+  <text x="795" y="186" text-anchor="middle" font-size="10" fill="#6b7280">Moy: </text>
+  <text x="835" y="186" font-size="10" fill="#e5e7eb">6.1 L/100</text>
+  <line x1="695" y1="195" x2="895" y2="195" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="710" y="215" font-size="10" fill="#34d399">14.5°C</text>
+  <rect x="790" y="200" width="100" height="20" rx="3" fill="#0a2010" stroke="#166534" stroke-width="1"/>
+  <rect x="792" y="202" width="55" height="16" rx="2" fill="#166534"/>
+  <text x="842" y="214" text-anchor="middle" font-size="9" fill="#e5e7eb">42%</text>
+
+  <!-- Left pins -->
+  <text x="670" y="265" font-size="10" fill="#9ca3af">LEFT PINS</text>
+
+  <!-- 3.3V -->
+  <circle cx="668" cy="285" r="5" fill="#fbbf24" stroke="#f59e0b" stroke-width="1.5"/>
+  <line x1="660" y1="285" x2="640" y2="285" stroke="#f59e0b" stroke-width="2"/>
+  <text x="677" y="289" font-size="11" fill="#fbbf24">3.3V</text>
+  <text x="677" y="302" font-size="8" fill="#6b7280">→ S TJA1051</text>
+
+  <!-- 5V -->
+  <circle cx="668" cy="320" r="5" fill="#fbbf24" stroke="#f59e0b" stroke-width="1.5"/>
+  <line x1="660" y1="320" x2="640" y2="320" stroke="#d97706" stroke-width="2"/>
+  <text x="677" y="324" font-size="11" fill="#fcd34d">5V</text>
+  <text x="677" y="337" font-size="8" fill="#6b7280">→ VCC TJA1051</text>
+
+  <!-- GND -->
+  <circle cx="668" cy="355" r="5" fill="#6b7280" stroke="#9ca3af" stroke-width="1.5"/>
+  <line x1="660" y1="355" x2="640" y2="355" stroke="#9ca3af" stroke-width="2"/>
+  <text x="677" y="359" font-size="11" fill="#9ca3af">GND</text>
+
+  <!-- GPIO26 TX -->
+  <circle cx="668" cy="390" r="5" fill="#f97316" stroke="#fb923c" stroke-width="1.5"/>
+  <line x1="660" y1="390" x2="640" y2="390" stroke="#fb923c" stroke-width="2"/>
+  <text x="677" y="394" font-size="11" fill="#fb923c">GPIO26</text>
+  <text x="677" y="407" font-size="8" fill="#f97316">CAN TX → CTX</text>
+
+  <!-- GPIO27 RX -->
+  <circle cx="668" cy="425" r="5" fill="#22c55e" stroke="#4ade80" stroke-width="1.5"/>
+  <line x1="660" y1="425" x2="640" y2="425" stroke="#4ade80" stroke-width="2"/>
+  <text x="677" y="429" font-size="11" fill="#4ade80">GPIO27</text>
+  <text x="677" y="442" font-size="8" fill="#4ade80">CAN RX ← CRX</text>
+
+  <!-- Buttons right side -->
+  <rect x="924" y="290" width="16" height="30" rx="4" fill="#134040" stroke="#0d9488" stroke-width="1.5"/>
+  <text x="944" y="302" font-size="9" fill="#5eead4">BTN1</text>
+  <text x="944" y="314" font-size="8" fill="#0d9488">GPIO35</text>
+  <text x="944" y="325" font-size="8" fill="#6b7280">page</text>
+
+  <rect x="924" y="345" width="16" height="30" rx="4" fill="#134040" stroke="#0d9488" stroke-width="1.5"/>
+  <text x="944" y="357" font-size="9" fill="#5eead4">BTN2</text>
+  <text x="944" y="369" font-size="8" fill="#0d9488">GPIO0</text>
+  <text x="944" y="380" font-size="8" fill="#6b7280">reset alerte</text>
+
+  <!-- USB connector -->
+  <rect x="770" y="548" width="50" height="12" rx="3" fill="#1f2937" stroke="#374151" stroke-width="1"/>
+  <text x="795" y="558" text-anchor="middle" font-size="8" fill="#4b5563">USB-C</text>
+  <text x="795" y="573" text-anchor="middle" font-size="8" fill="#4b5563">flash / alimentation</text>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- WIRES                                              -->
+  <!-- ═══════════════════════════════════════════════════ -->
+
+  <!-- CAN-H: OBD2 → TJA1051 CANH (purple) -->
+  <polyline points="55,215 220,215 220,205 320,205" fill="none" stroke="#8b5cf6" stroke-width="2.5"/>
+
+  <!-- CAN-L: OBD2 → TJA1051 CANL (teal) -->
+  <polyline points="55,255 230,255 230,235 320,235" fill="none" stroke="#14b8a6" stroke-width="2.5"/>
+
+  <!-- +12V → voltage reg note (dashed) -->
+  <polyline points="55,130 245,130 245,77 340,77" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <rect x="247" y="68" width="90" height="18" rx="3" fill="#1f2937" stroke="#374151"/>
+  <text x="292" y="80" text-anchor="middle" font-size="9" fill="#fbbf24">LM7805 → 5V</text>
+
+  <!-- 5V: regulator → TJA1051 VCC -->
+  <polyline points="337,77 337,133 495,133" fill="none" stroke="#f59e0b" stroke-width="2"/>
+
+  <!-- GND: OBD2 → TJA1051 GND -->
+  <polyline points="55,158 300,158 300,163 495,163" fill="none" stroke="#9ca3af" stroke-width="2"/>
+
+  <!-- TX: ESP32 GPIO26 → TJA1051 CTX (orange) -->
+  <polyline points="640,390 580,390 580,193 495,193" fill="none" stroke="#fb923c" stroke-width="2.5"/>
+
+  <!-- RX: TJA1051 CRX → ESP32 GPIO27 (green) -->
+  <polyline points="495,223 570,223 570,425 640,425" fill="none" stroke="#4ade80" stroke-width="2.5"/>
+
+  <!-- S: ESP32 3.3V → TJA1051 S (sky blue) -->
+  <polyline points="640,285 610,285 610,253 495,253" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+
+  <!-- 5V: ESP32 → TJA1051 VCC (amber dashed) -->
+  <polyline points="640,320 600,320 600,133" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <!-- connect to same node as regulator -->
+
+  <!-- GND: ESP32 → TJA1051 GND -->
+  <polyline points="640,355 620,355 620,163" fill="none" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4,2"/>
+
+  <!-- NC dashed -->
+  <polyline points="495,283 530,283 530,295" fill="none" stroke="#374151" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="533" y="305" font-size="8" fill="#374151">NC</text>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- ALERT BOX: TJA1050 warning                         -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <rect x="30" y="415" width="290" height="110" rx="6" fill="#1f1010" stroke="#7f1d1d" stroke-width="1.5"/>
+  <rect x="30" y="415" width="290" height="24" rx="6" fill="#7f1d1d"/>
+  <rect x="30" y="430" width="290" height="9" fill="#7f1d1d"/>
+  <text x="175" y="432" text-anchor="middle" font-size="11" font-weight="bold" fill="#fca5a5">⚠  TJA1050 (module bleu)</text>
+  <text x="45" y="455" font-size="10" fill="#fca5a5">Logique 5V — NON compatible ESP32 (3.3V)</text>
+  <text x="45" y="472" font-size="10" fill="#f87171">• TX : 3.3V ESP32 &lt; seuil 3.5V TJA1050</text>
+  <text x="45" y="489" font-size="10" fill="#f87171">• RX : 5V TJA1050 → destruction GPIO ESP32</text>
+  <text x="45" y="507" font-size="10" fill="#fca5a5">→ Utiliser le TJA1051 violet pour ce projet</text>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- LEGEND                                             -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <rect x="30" y="545" width="610" height="120" rx="6" fill="#111827" stroke="#374151" stroke-width="1"/>
+  <text x="45" y="563" font-size="11" font-weight="bold" fill="#9ca3af">Légende des fils</text>
+
+  <line x1="45" y1="578" x2="85" y2="578" stroke="#8b5cf6" stroke-width="2.5"/>
+  <text x="92" y="582" font-size="10" fill="#a78bfa">CAN-H 125 kbps</text>
+
+  <line x1="45" y1="598" x2="85" y2="598" stroke="#14b8a6" stroke-width="2.5"/>
+  <text x="92" y="602" font-size="10" fill="#5eead4">CAN-L 125 kbps</text>
+
+  <line x1="45" y1="618" x2="85" y2="618" stroke="#fb923c" stroke-width="2.5"/>
+  <text x="92" y="622" font-size="10" fill="#fb923c">TX logique ESP32 → TJA1051 CTX</text>
+
+  <line x1="45" y1="638" x2="85" y2="638" stroke="#4ade80" stroke-width="2.5"/>
+  <text x="92" y="642" font-size="10" fill="#4ade80">RX logique TJA1051 CRX → ESP32</text>
+
+  <line x1="230" y1="578" x2="270" y2="578" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="277" y="582" font-size="10" fill="#38bdf8">S = 3.3V → listen-only hardware</text>
+
+  <line x1="230" y1="598" x2="270" y2="598" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="277" y="602" font-size="10" fill="#fbbf24">+5V alimentation TJA1051</text>
+
+  <line x1="230" y1="618" x2="270" y2="618" stroke="#9ca3af" stroke-width="2"/>
+  <text x="277" y="622" font-size="10" fill="#9ca3af">Masse commune (GND)</text>
+
+  <line x1="230" y1="638" x2="270" y2="638" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="277" y="642" font-size="10" fill="#6b7280">12V → régulateur 5V (optionnel si USB)</text>
+
+</svg>
